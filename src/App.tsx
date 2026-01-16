@@ -1,5 +1,6 @@
 import type { CarouselItem } from "./components/Carousel";
 import Carousel from "./components/Carousel";
+import FadeCarousel from "./components/FadeCarousel";
 
 const carouselItems = [
 	{
@@ -70,6 +71,11 @@ function App() {
 	return (
 		<div className="max-w-3xl mx-auto p-4 space-y-8">
 			<Carousel items={carouselItems} />
+			<FadeCarousel
+				items={carouselItems}
+				autoPlay={true}
+				autoPlayInterval={5000}
+			/>
 		</div>
 	);
 }

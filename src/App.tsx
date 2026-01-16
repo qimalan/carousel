@@ -71,11 +71,7 @@ function App() {
 	return (
 		<div className="max-w-3xl mx-auto p-4 space-y-8">
 			<Carousel items={carouselItems} />
-			<FadeCarousel
-				items={carouselItems}
-				autoPlay={true}
-				autoPlayInterval={5000}
-			/>
+			<FadeCarousel items={carouselItems} />
 		</div>
 	);
 }
